@@ -4,16 +4,12 @@
   "fecha": "2026-12-02",
   "empresas": 1,
   "otros_total": 0,
-  "actualizado": "2026-12-01T21:44:27+0000"
+  "actualizado": "2026-12-01T21:47:48+0000"
  },
  "acreditados": [
   {
    "nombre": "Cintia",
    "hora": "14:51"
-  },
-  {
-   "nombre": "Juani",
-   "hora": ""
   },
   {
    "nombre": "Selene",
@@ -30,6 +26,10 @@
   {
    "nombre": "Cala",
    "hora": "18:32"
+  },
+  {
+   "nombre": "Fabio",
+   "hora": "18:46"
   }
  ],
  "mitos": [
