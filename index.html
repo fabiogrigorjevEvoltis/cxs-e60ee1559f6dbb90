@@ -96,16 +96,16 @@ b{font-weight:700}
 .oq.on{opacity:1;transition-delay:.45s}
 .oq i{font-style:normal;font-size:24px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;display:block;margin-top:6px}
 
-.agenda{list-style:none;margin-top:14px;flex:1;display:flex;flex-direction:column;min-height:0}
-.agenda li{flex:1;display:flex;gap:24px;align-items:center;padding:0 18px;border-top:2px solid rgba(40,41,56,.14)}
+.agenda{list-style:none;margin-top:8px;flex:1;display:flex;flex-direction:column;min-height:0}
+.agenda li{flex:1;display:flex;gap:16px;align-items:center;padding:0 12px;border-top:2px solid rgba(40,41,56,.14)}
 .agenda li:last-child{border-bottom:2px solid rgba(40,41,56,.14)}
-.agenda .h{flex:0 0 118px;font-weight:700;color:var(--violeta);font-size:36px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
-.agenda .d{font-size:28px;font-weight:300;line-height:1.2;color:var(--noche)}
+.agenda .h{flex:0 0 168px;font-weight:700;color:var(--violeta);font-size:26px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.agenda .d{font-size:24px;font-weight:300;line-height:1.15;color:var(--noche)}
 .agenda .d b{font-weight:700}
 .agenda li.ahora{background:var(--lavanda-100);border-radius:var(--radius-md);border-color:transparent}
 .agenda li.ahora + li{border-top-color:transparent}
-.tag-ahora{display:none;margin-left:10px;background:var(--violeta);color:var(--blanco);border-radius:var(--radius-pill);
-  padding:4px 14px;font-size:18px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;vertical-align:middle}
+.tag-ahora{display:none;margin-left:8px;background:var(--violeta);color:var(--blanco);border-radius:var(--radius-pill);
+  padding:3px 10px;font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;vertical-align:middle}
 .agenda li.ahora .tag-ahora{display:inline-block}
 
 .foot{flex-shrink:0;display:flex;gap:28px;align-items:center;margin:16px -72px 0;background:var(--indigo);color:var(--blanco);padding:22px 72px 28px}
@@ -207,19 +207,23 @@ if (Q.get('refresh')) CFG.REFRESH_S = Math.max(2, +Q.get('refresh') || CFG.REFRE
 if (Q.get('empresa') === '1') CFG.MOSTRAR_EMPRESA = true;
 if (Q.get('vista_s')) CFG.VISTA_S = Math.max(4, +Q.get('vista_s') || CFG.VISTA_S);
 
-/* Agenda vigente: mismos horarios que 01_instrucciones_delfi.md §9 y 02_segundo_cerebro_evento.md.
-   El texto de las 12:40 suma el sorteo, como en el HTML de acreditación (Fa lo aprobó ahí). No se inventaron horarios. */
+/* Agenda del PDF de Fa (01/12/2026), "Agenda horizontal (pantalla)".
+   Formato de cada fila: [inicio, fin, título, bajada]. Sin sorteo: no figura en el PDF. */
 var AGENDA = [
-  ['09:00','Coffee de bienvenida y acreditación'],
-  ['09:30','Ingreso al auditorio'],
-  ['09:45','Apertura institucional, con Marcelo y Max Bechara'],
-  ['10:30','Panel 1 · Tecnología: Suite Agéntica para Bancor y Social Learning'],
-  ['10:50','Panel 2 · Probado en casa: Automatizaciones y Clara'],
-  ['11:10','Panel 3 · BPO: Banco Galicia'],
-  ['11:30','Coffee y networking'],
-  ['12:00','Charla central: Derribando mitos de la IA para 2027, con Fabio Grigorjev'],
-  ['12:40','Cierre · sorteo de 10 libros digitales · <b>el regalo se entrega a la salida</b>']
+  ['09:00','09:30','Coffee de bienvenida y acreditación',''],
+  ['09:30','09:45','Ingreso al auditorio',''],
+  ['09:45','10:15','Apertura institucional','Moderación + Marcelo'],
+  ['10:15','10:30','Transición a paneles',''],
+  ['10:30','10:50','Panel 1 · IA aplicada','Suite Agéntica para Social Learning'],
+  ['10:50','11:10','Panel 2 · Probado en casa','Automatizaciones y Clara'],
+  ['11:10','11:30','Panel 3 · La experiencia un paso adelante',''],
+  ['11:30','11:45','Charla de Rindo',''],
+  ['11:45','12:00','Networking y break',''],
+  ['12:00','12:30','Derribando mitos de la IA para 2027','Charla central, con Fabio'],
+  ['12:30','12:40','Recap','Breve recap de la moderadora'],
+  ['12:40','13:00','Cierre','A cargo de Marcelo y Max']
 ];
+function horaTxt(t){return String(t).replace(/^0/,'');}
 
 /* Datos de respaldo (los mismos de data.json, EJEMPLO). Sirven cuando la página se abre como archivo (file://) y no puede leer data.json. */
 var FALLBACK = {"meta": {"ejemplo": false, "fecha": "2026-12-02", "empresas": 0, "otros_total": 0, "actualizado": ""}, "acreditados": [], "mitos": [{"id": "mito-01", "texto": "Mejor esperar a que la tecnología madure.", "votos": 0}, {"id": "mito-02", "texto": "La IA nos va a reemplazar.", "votos": 0}, {"id": "mito-03", "texto": "Un agente es un chatbot más inteligente.", "votos": 0}, {"id": "mito-04", "texto": "Mis clientes quieren hablar con personas.", "votos": 0}], "otros": []};
@@ -338,8 +342,8 @@ setInterval(mostrarOtro,CFG.OTROS_S*1000);
   var ul=$('agenda');
   AGENDA.forEach(function(a,i){
     var li=document.createElement('li'); li.id='ag-'+i;
-    var hora=a[0].replace(/^0/,'');
-    li.innerHTML='<span class="h">'+hora+'</span><span class="d">'+a[1]+'<span class="tag-ahora">Ahora</span></span>';
+    var tit=a[2]+(a[3]?' · '+a[3]:'');
+    li.innerHTML='<span class="h">'+horaTxt(a[0])+'–'+horaTxt(a[1])+'</span><span class="d">'+tit+'<span class="tag-ahora">Ahora</span></span>';
     ul.appendChild(li);
   });
 })();
