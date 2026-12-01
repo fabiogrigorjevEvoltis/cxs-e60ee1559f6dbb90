@@ -2,16 +2,37 @@
  "meta": {
   "ejemplo": false,
   "fecha": "2026-12-02",
-  "empresas": 0,
+  "empresas": 1,
   "otros_total": 0,
-  "actualizado": "2026-12-01T19:59:25+0000"
+  "actualizado": "2026-12-01T21:13:00+0000"
  },
- "acreditados": [],
+ "acreditados": [
+  {
+   "nombre": "Cintia",
+   "hora": "14:51"
+  },
+  {
+   "nombre": "Juani",
+   "hora": ""
+  },
+  {
+   "nombre": "Selene",
+   "hora": "15:36"
+  },
+  {
+   "nombre": "Samira",
+   "hora": "17:53"
+  },
+  {
+   "nombre": "Fabio",
+   "hora": "17:55"
+  }
+ ],
  "mitos": [
   {
    "id": "mito-01",
    "texto": "Mejor esperar a que la tecnología madure.",
-   "votos": 0
+   "votos": 1
   },
   {
    "id": "mito-02",
