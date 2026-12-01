@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 1,
   "otros_total": 0,
-  "actualizado": "2026-12-01T21:25:57+0000"
+  "actualizado": "2026-12-01T21:31:48+0000"
  },
  "acreditados": [
   {
@@ -30,6 +30,10 @@
   {
    "nombre": "Nati",
    "hora": "18:25"
+  },
+  {
+   "nombre": "Cala",
+   "hora": "18:32"
   }
  ],
  "mitos": [
