@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 1,
   "otros_total": 0,
-  "actualizado": "2026-12-01T21:48:03+0000"
+  "actualizado": "2026-12-01T21:48:19+0000"
  },
  "acreditados": [
   {
@@ -50,7 +50,7 @@
   {
    "id": "mito-03",
    "texto": "Un agente es un chatbot más inteligente.",
-   "votos": 0
+   "votos": 1
   },
   {
    "id": "mito-04",
