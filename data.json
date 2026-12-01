@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 1,
   "otros_total": 0,
-  "actualizado": "2026-12-01T21:31:48+0000"
+  "actualizado": "2026-12-01T21:42:37+0000"
  },
  "acreditados": [
   {
@@ -40,7 +40,7 @@
   {
    "id": "mito-01",
    "texto": "Mejor esperar a que la tecnología madure.",
-   "votos": 1
+   "votos": 0
   },
   {
    "id": "mito-02",
@@ -55,7 +55,7 @@
   {
    "id": "mito-04",
    "texto": "Mis clientes quieren hablar con personas.",
-   "votos": 1
+   "votos": 2
   }
  ],
  "otros": []
