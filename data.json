@@ -2,14 +2,18 @@
  "meta": {
   "ejemplo": false,
   "fecha": "2026-12-02",
-  "empresas": 0,
+  "empresas": 1,
   "otros_total": 0,
-  "actualizado": "2026-12-02T11:52:43+0000"
+  "actualizado": "2026-12-02T11:59:57+0000"
  },
  "acreditados": [
   {
    "nombre": "Marina",
    "hora": "08:51"
+  },
+  {
+   "nombre": "Gabriela",
+   "hora": "08:58"
   }
  ],
  "mitos": [
