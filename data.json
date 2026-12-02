@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 20,
   "otros_total": 1,
-  "actualizado": "2026-12-02T12:16:56+0000"
+  "actualizado": "2026-12-02T12:17:56+0000"
  },
  "acreditados": [
   {
@@ -100,11 +100,11 @@
    "hora": "09:05"
   },
   {
-   "nombre": "Marcos",
+   "nombre": "Joaquin",
    "hora": "09:06"
   },
   {
-   "nombre": "Joaquin",
+   "nombre": "Marcos",
    "hora": "09:06"
   },
   {
@@ -161,7 +161,7 @@
   {
    "id": "mito-02",
    "texto": "La IA nos va a reemplazar.",
-   "votos": 5
+   "votos": 6
   },
   {
    "id": "mito-03",
@@ -171,7 +171,7 @@
   {
    "id": "mito-04",
    "texto": "Mis clientes quieren hablar con personas.",
-   "votos": 6
+   "votos": 7
   }
  ],
  "otros": []
