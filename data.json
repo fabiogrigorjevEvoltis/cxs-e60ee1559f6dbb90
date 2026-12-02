@@ -4,9 +4,14 @@
   "fecha": "2026-12-02",
   "empresas": 0,
   "otros_total": 0,
-  "actualizado": "2026-12-02T11:21:26+0000"
+  "actualizado": "2026-12-02T11:51:25+0000"
  },
- "acreditados": [],
+ "acreditados": [
+  {
+   "nombre": "Marina",
+   "hora": "08:51"
+  }
+ ],
  "mitos": [
   {
    "id": "mito-01",
