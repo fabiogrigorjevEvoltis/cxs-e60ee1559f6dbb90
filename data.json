@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 16,
   "otros_total": 0,
-  "actualizado": "2026-12-02T12:06:41+0000"
+  "actualizado": "2026-12-02T12:06:32+0000"
  },
  "acreditados": [
   {
@@ -100,16 +100,16 @@
    "hora": "09:05"
   },
   {
-   "nombre": "Marcos",
-   "hora": "09:06"
-  },
-  {
    "nombre": "Joaquin",
    "hora": "09:06"
   },
   {
    "nombre": "Santiago",
    "hora": "09:06"
+  },
+  {
+   "nombre": "Marcos",
+   "hora": "12:06"
   }
  ],
  "mitos": [
@@ -121,7 +121,7 @@
   {
    "id": "mito-02",
    "texto": "La IA nos va a reemplazar.",
-   "votos": 2
+   "votos": 1
   },
   {
    "id": "mito-03",
