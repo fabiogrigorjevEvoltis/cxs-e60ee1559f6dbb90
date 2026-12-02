@@ -2,9 +2,9 @@
  "meta": {
   "ejemplo": false,
   "fecha": "2026-12-02",
-  "empresas": 15,
+  "empresas": 16,
   "otros_total": 0,
-  "actualizado": "2026-12-02T12:06:29+0000"
+  "actualizado": "2026-12-02T12:06:46+0000"
  },
  "acreditados": [
   {
@@ -96,16 +96,20 @@
    "hora": "09:05"
   },
   {
+   "nombre": "Ignacio",
+   "hora": "09:05"
+  },
+  {
    "nombre": "Joaquin",
+   "hora": "09:06"
+  },
+  {
+   "nombre": "Marcos",
    "hora": "09:06"
   },
   {
    "nombre": "Santiago",
    "hora": "09:06"
-  },
-  {
-   "nombre": "Marcos",
-   "hora": "12:06"
   }
  ],
  "mitos": [
@@ -117,7 +121,7 @@
   {
    "id": "mito-02",
    "texto": "La IA nos va a reemplazar.",
-   "votos": 1
+   "votos": 2
   },
   {
    "id": "mito-03",
