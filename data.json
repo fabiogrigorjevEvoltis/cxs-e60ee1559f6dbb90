@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 20,
   "otros_total": 0,
-  "actualizado": "2026-12-02T12:11:39+0000"
+  "actualizado": "2026-12-02T12:12:01+0000"
  },
  "acreditados": [
   {
@@ -89,7 +89,7 @@
   },
   {
    "nombre": "Carla",
-   "hora": "12:05"
+   "hora": "09:05"
   },
   {
    "nombre": "Marcos",
@@ -154,12 +154,12 @@
   {
    "id": "mito-03",
    "texto": "Un agente es un chatbot más inteligente.",
-   "votos": 0
+   "votos": 1
   },
   {
    "id": "mito-04",
    "texto": "Mis clientes quieren hablar con personas.",
-   "votos": 5
+   "votos": 6
   }
  ],
  "otros": []
