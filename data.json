@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 24,
   "otros_total": 4,
-  "actualizado": "2026-12-02T13:18:48+0000"
+  "actualizado": "2026-12-02T13:20:53+0000"
  },
  "acreditados": [
   {
@@ -203,7 +203,7 @@
   {
    "id": "mito-04",
    "texto": "Mis clientes quieren hablar con personas.",
-   "votos": 8
+   "votos": 9
   }
  ],
  "otros": []
