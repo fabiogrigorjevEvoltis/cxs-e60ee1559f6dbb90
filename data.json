@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 6,
   "otros_total": 0,
-  "actualizado": "2026-12-02T12:02:21+0000"
+  "actualizado": "2026-12-02T12:03:28+0000"
  },
  "acreditados": [
   {
@@ -46,6 +46,10 @@
   {
    "nombre": "Arnaldo",
    "hora": "09:01"
+  },
+  {
+   "nombre": "Elicer",
+   "hora": "09:02"
   }
  ],
  "mitos": [
