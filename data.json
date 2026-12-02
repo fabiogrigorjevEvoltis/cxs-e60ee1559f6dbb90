@@ -3,8 +3,8 @@
   "ejemplo": false,
   "fecha": "2026-12-02",
   "empresas": 7,
-  "otros_total": 1,
-  "actualizado": "2026-12-02T12:03:35+0000"
+  "otros_total": 0,
+  "actualizado": "2026-12-02T12:03:47+0000"
  },
  "acreditados": [
   {
@@ -78,10 +78,5 @@
    "votos": 1
   }
  ],
- "otros": [
-  {
-   "texto": "aprobados",
-   "aprobado": true
-  }
- ]
+ "otros": []
 }
