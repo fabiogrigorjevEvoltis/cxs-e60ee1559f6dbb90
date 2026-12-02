@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 22,
   "otros_total": 3,
-  "actualizado": "2026-12-02T12:36:00+0000"
+  "actualizado": "2026-12-02T12:45:42+0000"
  },
  "acreditados": [
   {
@@ -170,6 +170,10 @@
   {
    "nombre": "Samira",
    "hora": "09:30"
+  },
+  {
+   "nombre": "Santiago",
+   "hora": "09:44"
   }
  ],
  "mitos": [
