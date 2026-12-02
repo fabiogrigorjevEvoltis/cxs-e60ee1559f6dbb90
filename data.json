@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 20,
   "otros_total": 1,
-  "actualizado": "2026-12-02T12:12:38+0000"
+  "actualizado": "2026-12-02T12:14:12+0000"
  },
  "acreditados": [
   {
@@ -88,6 +88,10 @@
    "hora": "09:05"
   },
   {
+   "nombre": "Carla",
+   "hora": "09:05"
+  },
+  {
    "nombre": "Marcos",
    "hora": "09:05"
   },
@@ -140,8 +144,8 @@
    "hora": "09:12"
   },
   {
-   "nombre": "Carla",
-   "hora": "12:05"
+   "nombre": "Juani",
+   "hora": "09:13"
   }
  ],
  "mitos": [
