@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 26,
   "otros_total": 5,
-  "actualizado": "2026-12-02T14:39:23+0000"
+  "actualizado": "2026-12-02T14:40:16+0000"
  },
  "acreditados": [
   {
@@ -220,7 +220,7 @@
  ],
  "otros": [
   {
-   "texto": "El futuro de la tecnología es único e inevitable. Por lo tanto, si no lo construimos nosotros alguie",
+   "texto": "El futuro de la tecnología es único e inevitable. Por lo tanto, si no lo construimos nosotros alguien más lo hará.",
    "aprobado": true
   }
  ]
