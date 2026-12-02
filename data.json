@@ -2,9 +2,9 @@
  "meta": {
   "ejemplo": false,
   "fecha": "2026-12-02",
-  "empresas": 17,
+  "empresas": 18,
   "otros_total": 0,
-  "actualizado": "2026-12-02T12:07:10+0000"
+  "actualizado": "2026-12-02T12:07:38+0000"
  },
  "acreditados": [
   {
@@ -100,16 +100,20 @@
    "hora": "09:05"
   },
   {
-   "nombre": "Joaquin",
+   "nombre": "Marcos",
    "hora": "09:06"
   },
   {
-   "nombre": "Marcos",
+   "nombre": "Joaquin",
    "hora": "09:06"
   },
   {
    "nombre": "Santiago",
    "hora": "09:06"
+  },
+  {
+   "nombre": "Andres",
+   "hora": "09:07"
   },
   {
    "nombre": "Paula",
