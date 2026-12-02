@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 10,
   "otros_total": 0,
-  "actualizado": "2026-12-02T12:04:55+0000"
+  "actualizado": "2026-12-02T12:05:20+0000"
  },
  "acreditados": [
   {
@@ -74,6 +74,10 @@
   {
    "nombre": "Candelaria",
    "hora": "09:04"
+  },
+  {
+   "nombre": "Carla",
+   "hora": "12:05"
   }
  ],
  "mitos": [
