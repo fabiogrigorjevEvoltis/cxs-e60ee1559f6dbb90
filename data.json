@@ -2,9 +2,9 @@
  "meta": {
   "ejemplo": false,
   "fecha": "2026-12-02",
-  "empresas": 6,
-  "otros_total": 0,
-  "actualizado": "2026-12-02T12:03:28+0000"
+  "empresas": 7,
+  "otros_total": 1,
+  "actualizado": "2026-12-02T12:03:35+0000"
  },
  "acreditados": [
   {
@@ -48,6 +48,10 @@
    "hora": "09:01"
   },
   {
+   "nombre": "Guillermo",
+   "hora": "09:02"
+  },
+  {
    "nombre": "Elicer",
    "hora": "09:02"
   }
@@ -71,8 +75,13 @@
   {
    "id": "mito-04",
    "texto": "Mis clientes quieren hablar con personas.",
-   "votos": 0
+   "votos": 1
   }
  ],
- "otros": []
+ "otros": [
+  {
+   "texto": "aprobados",
+   "aprobado": true
+  }
+ ]
 }
