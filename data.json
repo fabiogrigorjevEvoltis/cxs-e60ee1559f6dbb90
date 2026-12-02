@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 24,
   "otros_total": 4,
-  "actualizado": "2026-12-02T13:20:53+0000"
+  "actualizado": "2026-12-02T13:24:16+0000"
  },
  "acreditados": [
   {
@@ -193,7 +193,7 @@
   {
    "id": "mito-02",
    "texto": "La IA nos va a reemplazar.",
-   "votos": 9
+   "votos": 10
   },
   {
    "id": "mito-03",
