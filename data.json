@@ -4,7 +4,7 @@
   "fecha": "2026-12-02",
   "empresas": 22,
   "otros_total": 2,
-  "actualizado": "2026-12-02T12:29:05+0000"
+  "actualizado": "2026-12-02T12:29:28+0000"
  },
  "acreditados": [
   {
@@ -177,7 +177,7 @@
   {
    "id": "mito-02",
    "texto": "La IA nos va a reemplazar.",
-   "votos": 7
+   "votos": 6
   },
   {
    "id": "mito-03",
@@ -187,7 +187,7 @@
   {
    "id": "mito-04",
    "texto": "Mis clientes quieren hablar con personas.",
-   "votos": 7
+   "votos": 8
   }
  ],
  "otros": []
