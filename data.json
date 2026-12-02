@@ -2,40 +2,11 @@
  "meta": {
   "ejemplo": false,
   "fecha": "2026-12-02",
-  "empresas": 1,
+  "empresas": 0,
   "otros_total": 0,
-  "actualizado": "2026-12-01T21:48:19+0000"
+  "actualizado": "2026-12-02T11:21:26+0000"
  },
- "acreditados": [
-  {
-   "nombre": "Cintia",
-   "hora": "14:51"
-  },
-  {
-   "nombre": "Juani",
-   "hora": ""
-  },
-  {
-   "nombre": "Selene",
-   "hora": "15:36"
-  },
-  {
-   "nombre": "Samira",
-   "hora": "17:53"
-  },
-  {
-   "nombre": "Nati",
-   "hora": "18:25"
-  },
-  {
-   "nombre": "Cala",
-   "hora": "18:32"
-  },
-  {
-   "nombre": "Fabio",
-   "hora": "18:46"
-  }
- ],
+ "acreditados": [],
  "mitos": [
   {
    "id": "mito-01",
@@ -50,12 +21,12 @@
   {
    "id": "mito-03",
    "texto": "Un agente es un chatbot más inteligente.",
-   "votos": 1
+   "votos": 0
   },
   {
    "id": "mito-04",
    "texto": "Mis clientes quieren hablar con personas.",
-   "votos": 1
+   "votos": 0
   }
  ],
  "otros": []
